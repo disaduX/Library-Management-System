@@ -69,7 +69,7 @@ public class DashboardPageController implements Initializable {
     }
 
     private void loadDashboardCounts() {
-        lblTotalBooks.setText("0");
+        lblTotalBooks.setText(String.valueOf(AddBookPageController.totalBooks));
         lblTotalMembers.setText("0");
         lblBorrowed.setText("0");
         lblOverdue.setText("0");
